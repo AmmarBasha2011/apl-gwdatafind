@@ -1,0 +1,20 @@
+{
+  "name": "gwdatafind",
+  "package": "gwdatafind",
+  "version": "1.0.0",
+  "title": "مكتبة gwdatafind — مكتبة gwdatafind للغة APL للغة APL",
+  "description": "مكتبة gwdatafind للغة APL. كلمات عربية للغة APL تلف حزمة gwdatafind.",
+  "entry": "gwdatafind_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gwdatafind"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gwdatafind"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gwdatafind"
+}
